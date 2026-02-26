@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "texto": "Hacer tarea",
+    "completada": true
+  },
+  {
+    "id": 2,
+    "texto": "comprar hojas",
+    "completada": true
+  },
+  {
+    "id": 3,
+    "texto": "realizar informe",
+    "completada": false
+  },
+  {
+    "id": 4,
+    "texto": "Revisar codigo",
+    "completada": false
+  }
+]
